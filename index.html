@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>မင်္ဂလာဖိတ်စာ | Aung Ko &amp; Su Myat</title>
+
+  <!-- Google Fonts: Burmese & Luxury Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Noto+Serif+Myanmar:wght@400;600;700&family=Padauk:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating Golden Sparkles Canvas -->
+  <canvas id="sparkle-canvas" aria-hidden="true"></canvas>
+
+  <!-- Music Toggle Button -->
+  <button id="music-toggle" class="music-btn" aria-label="Toggle Background Music" title="ဂီတဖွင့်/ပိတ်">
+    <span class="music-icon">♪</span>
+    <span class="music-label">OFF</span>
+  </button>
+
+  <!-- Cover Envelope Screen -->
+  <section id="cover-screen" class="cover-screen">
+    <div class="cover-card">
+      <div class="ornament-top">✦ ❖ ✦</div>
+      <p class="eyebrow">WEDDING INVITATION</p>
+      <p class="subtitle-my">မင်္ဂလာဧည့်ခံပွဲ ဖိတ်ကြားလွှာ</p>
+
+      <h1 class="couple-names">
+        <span>Aung Ko</span>
+        <span class="amp">&amp;</span>
+        <span>Su Myat</span>
+      </h1>
+      <p class="couple-names-my">အောင်ကို နှင့် ဆုမြတ်</p>
+
+      <div class="divider"></div>
+      <p class="cover-date">၂၀၂၇ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၁၄ ရက် (တနင်္ဂနွေနေ့)</p>
+      <p class="cover-date-en">February 14, 2027 • Yangon, Myanmar</p>
+
+      <button id="open-invitation" class="btn-gold">
+        ဖိတ်စာဖွင့်မည် / Open Invitation
+      </button>
+      <div class="ornament-bottom">✦</div>
+    </div>
+  </section>
+
+  <!-- Main Invitation Content -->
+  <main id="main-content" class="main-content hidden">
+    <!-- Hero Section -->
+    <header class="hero section">
+      <div class="glass-card hero-card">
+        <p class="eyebrow">SAVE THE DATE</p>
+        <h2 class="section-title-my">မင်္ဂလာဦးဆွမ်းကျွေးနှင့် ဧည့်ခံပွဲ</h2>
+        <h1 class="hero-names">Aung Ko &amp; Su Myat</h1>
+        <p class="hero-quote">
+          “နှစ်ကိုယ်တူ ဘဝခရီးလမ်းကို မေတ္တာတရားဖြင့် အတူလျှောက်လှမ်းကြမည့် မင်္ဂလာနေ့ရက်မြတ်သို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။”
+        </p>
+
+        <!-- Countdown Timer -->
+        <div class="countdown" id="countdown">
+          <div class="time-box">
+            <span id="days">00</span>
+            <small>ရက် / Days</small>
+          </div>
+          <div class="time-box">
+            <span id="hours">00</span>
+            <small>နာရီ / Hours</small>
+          </div>
+          <div class="time-box">
+            <span id="minutes">00</span>
+            <small>မိနစ် / Mins</small>
+          </div>
+          <div class="time-box">
+            <span id="seconds">00</span>
+            <small>စက္ကန့် / Secs</small>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Event Details & Venue -->
+    <section class="section">
+      <div class="glass-card">
+        <p class="eyebrow">WHEN &amp; WHERE</p>
+        <h2 class="section-title">မင်္ဂလာအစီအစဉ်နှင့် နေရာ</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="time-badge">၀၉:၀၀ AM</div>
+            <div class="timeline-info">
+              <h3>မင်္ဂလာလက်မှတ်ရေးထိုးပွဲ</h3>
+              <p>Ceremony &amp; Ring Exchange</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="time-badge">၁၀:၀၀ AM</div>
+            <div class="timeline-info">
+              <h3>မင်္ဂလာဧည့်ခံပွဲ (နေ့လယ်စာ)</h3>
+              <p>Wedding Reception &amp; Luncheon</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="time-badge">၁၂:၀၀ PM</div>
+            <div class="timeline-info">
+              <h3>အမှတ်တရဓာတ်ပုံရိုက်ကူးခြင်း</h3>
+              <p>Photo Session &amp; Blessing</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="venue-box">
+          <h3>Grand Ballroom, Sedona Hotel Yangon</h3>
+          <p>အမှတ် (၁)၊ ကမ္ဘာအေးဘုရားလမ်း၊ ရန်ကင်းမြို့နယ်၊ ရန်ကုန်မြို့။</p>
+          <div class="action-buttons">
+            <a class="btn-outline" href="https://maps.google.com/?q=Sedona+Hotel+Yangon" target="_blank" rel="noopener noreferrer">
+              Google Maps ကြည့်ရန်
+            </a>
+            <button id="download-ics" class="btn-gold">
+              Calendar ထဲသိမ်းရန် (.ics)
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="section">
+      <div class="glass-card">
+        <p class="eyebrow">OUR MOMENTS</p>
+        <h2 class="section-title">အမှတ်တရဓာတ်ပုံများ</h2>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Wedding Couple 1" class="gallery-img" />
+          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Wedding Couple 2" class="gallery-img" />
+          <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=800&q=80" alt="Wedding Couple 3" class="gallery-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP & Wishes Wall -->
+    <section class="section">
+      <div class="glass-card">
+        <p class="eyebrow">RSVP &amp; WISHES</p>
+        <h2 class="section-title">တက်ရောက်မှုအကြောင်းကြားစာနှင့် ဆုတောင်းစကား</h2>
+
+        <form id="rsvp-form" class="rsvp-form">
+          <div class="form-group">
+            <label for="guest-name">အမည် / Full Name</label>
+            <input type="text" id="guest-name" placeholder="ဥပမာ - ကိုမင်းခန့်" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="attendance">တက်ရောက်မှု / Attendance</label>
+              <select id="attendance">
+                <option value="attending">တက်ရောက်ပါမည် (Attending)</option>
+                <option value="not-attending">မတက်ရောက်နိုင်ပါ (Unable to Attend)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="guest-count">လူဦးရေ / Guests</label>
+              <input type="number" id="guest-count" min="1" max="10" value="1" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="guest-wish">ဆုတောင်းစကား / Blessing Message</label>
+            <textarea id="guest-wish" rows="3" placeholder="သတို့သားနှင့် သတို့သမီးအတွက် ဆုတောင်းစကား ရေးပေးခဲ့ပါ..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-gold full-width">
+            ပေးပို့မည် / Send RSVP &amp; Wish
+          </button>
+        </form>
+
+        <div id="form-feedback" class="feedback hidden"></div>
+
+        <div class="wishes-wall">
+          <h3>ဧည့်သည်တော်များ၏ ဆုတောင်းစကားများ</h3>
+          <div id="wishes-list" class="wishes-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="footer-love">With Love, Aung Ko &amp; Su Myat</p>
+      <div class="footer-credit">
+        <span class="credit-dot">✦</span>
+        <span>create by ZMH Graphic Design Studio</span>
+        <span class="credit-dot">✦</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close">&times;</button>
+    <img id="lightbox-img" src="" alt="Preview" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
